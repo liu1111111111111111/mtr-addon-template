@@ -1,4 +1,4 @@
-package cn.zbx1425.mtraddontemplate;
+package cn.aike.ate;
 
 import mtr.CreativeModeTabs;
 import mtr.RegistryObject;
